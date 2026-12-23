@@ -1,15 +1,15 @@
 
 {
-  "name": "Meshy AI for Chili3D",
-  "version": "1.0.0",
-  "description": "Generate 3D models using Meshy AI inside Chili3D",
-  "main": "dist/main.js",
-  "author": {
-    "name": "Yoka"
-  },
-  "engines": {
-    "chili3d": ">=0.6"
-  },
-  "importmap": "importmap.json"
+    "name": "Meshy AI",
+    "version": "1.0.0",
+    "description": "Generate 3D models with Meshy AI inside Chili3D",
+    "main": "extension.js",
+    "type": "module",
+    "author": {
+        "name": "Yoka"
+    },
+    "engines": {
+        "chili3d": ">=0.6"
+    },
+    "importmap": "importmap.json"
 }
-
