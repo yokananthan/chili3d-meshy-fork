@@ -1,30 +1,23 @@
-// Demo Plugin for Chili3D
-// This plugin demonstrates the plugin system capabilities
-
 import type { CommandKeys, Plugin } from "@chili3d/core";
+import { MeshyCommand } from "./commands/meshy";
 
-import { HelloWorldCommand } from "./commands/hello";
-
-const DemoPlugin: Plugin = {
-    commands: [HelloWorldCommand],
+const MeshyPlugin: Plugin = {
+    commands: [MeshyCommand],
     ribbons: [
         {
             tabName: "ribbon.tab.manager",
             groups: [
                 {
                     groupName: "ribbon.group.other",
-                    items: ["demo.hello" as CommandKeys],
+                    items: ["meshy.generate" as CommandKeys],
                 },
             ],
         },
     ],
-    // Appended to the manual the AI assistant reads, so it can tell the user what this
-    // button does instead of guessing from the name.
     guide: [
         {
-            name: "TS Plugin",
-            content:
-                "The “TS Plugin” button in the Manager tab shows a hello message. It is a demo plugin, not a modeling command.",
+            name: "Meshy AI",
+            content: "Generate 3D models using Meshy AI.",
         },
     ],
     i18nResources: [
@@ -32,19 +25,10 @@ const DemoPlugin: Plugin = {
             language: "en",
             display: "English",
             translation: {
-                "command.demo.hello": "TS Plugin",
-                "demo.hello.message": "Hello, This is a demo plugin!",
-            },
-        } as any,
-        {
-            language: "zh-CN",
-            display: "简体中文",
-            translation: {
-                "command.demo.hello": "TS 插件",
-                "demo.hello.message": "你好，这是一个演示插件！",
+                "command.meshy.generate": "Meshy AI",
             },
         } as any,
     ],
 };
 
-export default DemoPlugin;
+export default MeshyPlugin;
