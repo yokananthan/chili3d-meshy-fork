@@ -1,13 +1,15 @@
+
 {
-    "name": "Demo Plugin",
-    "version": "1.0.0",
-    "description": "A demo plugin for Chili3D showing plugin system capabilities",
-    "main": "dist/main.js",
-    "author": {
-        "name": "Chili3D Team"
-    },
-    "engines": {
-        "chili3d": ">=0.6"
-    },
-    "importmap": "importmap.json"
+  "name": "Meshy AI for Chili3D",
+  "version": "1.0.0",
+  "description": "Generate 3D models using Meshy AI inside Chili3D",
+  "main": "dist/main.js",
+  "author": {
+    "name": "Yoka"
+  },
+  "engines": {
+    "chili3d": ">=0.6"
+  },
+  "importmap": "importmap.json"
 }
+
