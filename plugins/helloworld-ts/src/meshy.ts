@@ -2,22 +2,26 @@ import {
     command,
     type IApplication,
     type ICommand,
-    PubSub
 } from "@chili3d/core";
+
+import { createMeshyPanel } from "../ui/panel";
 
 @command({
     key: "meshy.generate" as any,
     icon: {
         type: "path",
-        value: "icons/hello.svg",
+        value: "icons/meshy.svg",
     },
-    helpText: "Generate a 3D model with Meshy AI",
+    helpText: "Open Meshy AI",
 })
 export class MeshyCommand implements ICommand {
     async execute(application: IApplication): Promise<void> {
-        PubSub.default.pub(
-            "showToast",
-            "Meshy AI plugin is ready!"
-        );
+        const panel = createMeshyPanel();
+        panel.style.position = "fixed";
+        panel.style.top = "80px";
+        panel.style.right = "30px";
+        panel.style.zIndex = "9999";
+
+        application.mainWindow?.append(panel);
     }
 }
